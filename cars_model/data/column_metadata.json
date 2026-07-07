@@ -1,0 +1,212 @@
+{
+    "Brand": {
+        "id": "Brand",
+        "name": "Brand",
+        "type": "String",
+        "nullable": false,
+        "unique": false,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "-",
+            "max": "-",
+            "mean": "-",
+            "missing": "0.0%",
+            "unique": 99
+        }
+    },
+    "Model": {
+        "id": "Model",
+        "name": "Model",
+        "type": "String",
+        "nullable": false,
+        "unique": false,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "-",
+            "max": "-",
+            "mean": "-",
+            "missing": "0.0%",
+            "unique": 1030
+        }
+    },
+    "Year": {
+        "id": "Year",
+        "name": "Year",
+        "type": "Float",
+        "nullable": false,
+        "unique": false,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "1953.0",
+            "max": "2026.0",
+            "mean": "2015.9",
+            "missing": "0.0%",
+            "unique": 61
+        }
+    },
+    "Kilometers": {
+        "id": "Kilometers",
+        "name": "Kilometers",
+        "type": "Float",
+        "nullable": false,
+        "unique": false,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "0.0",
+            "max": "255888888.0",
+            "mean": "179018.62",
+            "missing": "0.0%",
+            "unique": 1235
+        }
+    },
+    "Transmission Type": {
+        "id": "Transmission Type",
+        "name": "Transmission Type",
+        "type": "String",
+        "nullable": false,
+        "unique": false,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "-",
+            "max": "-",
+            "mean": "-",
+            "missing": "0.0%",
+            "unique": 2
+        }
+    },
+    "Fuel Type": {
+        "id": "Fuel Type",
+        "name": "Fuel Type",
+        "type": "String",
+        "nullable": false,
+        "unique": false,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "-",
+            "max": "-",
+            "mean": "-",
+            "missing": "0.0%",
+            "unique": 5
+        }
+    },
+    "Price_EGP": {
+        "id": "Price_EGP",
+        "name": "Price_EGP",
+        "type": "Float",
+        "nullable": false,
+        "unique": false,
+        "visible": true,
+        "constraints": [
+            "Price_EGP < 400000"
+        ],
+        "stats": {
+            "min": "0.0",
+            "max": "395000.0",
+            "mean": "242611.12",
+            "missing": "0.0%",
+            "unique": 157
+        }
+    },
+    "CarAge": {
+        "id": "CarAge",
+        "name": "CarAge",
+        "type": "Float",
+        "nullable": false,
+        "unique": false,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "0.0",
+            "max": "73.0",
+            "mean": "10.1",
+            "missing": "0.0%",
+            "unique": 61
+        }
+    },
+    "Image1": {
+        "id": "Image1",
+        "name": "Image1",
+        "type": "String",
+        "nullable": false,
+        "unique": false,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "-",
+            "max": "-",
+            "mean": "-",
+            "missing": "0.0%",
+            "unique": 15136
+        }
+    },
+    "Image2": {
+        "id": "Image2",
+        "name": "Image2",
+        "type": "String",
+        "nullable": true,
+        "unique": false,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "-",
+            "max": "-",
+            "mean": "-",
+            "missing": "5.7%",
+            "unique": 14337
+        }
+    },
+    "Image3": {
+        "id": "Image3",
+        "name": "Image3",
+        "type": "String",
+        "nullable": true,
+        "unique": false,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "-",
+            "max": "-",
+            "mean": "-",
+            "missing": "9.0%",
+            "unique": 13833
+        }
+    },
+    "Image4": {
+        "id": "Image4",
+        "name": "Image4",
+        "type": "String",
+        "nullable": true,
+        "unique": false,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "-",
+            "max": "-",
+            "mean": "-",
+            "missing": "99.0%",
+            "unique": 1
+        }
+    },
+    "URL": {
+        "id": "URL",
+        "name": "URL",
+        "type": "String",
+        "nullable": false,
+        "unique": true,
+        "visible": true,
+        "constraints": [],
+        "stats": {
+            "min": "-",
+            "max": "-",
+            "mean": "-",
+            "missing": "0.0%",
+            "unique": 15205
+        }
+    }
+}

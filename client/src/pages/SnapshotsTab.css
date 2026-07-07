@@ -1,0 +1,170 @@
+.snap-container {
+  display: flex;
+  gap: 1.5rem;
+  color: #f8fafc;
+  min-height: 500px;
+}
+
+.snap-main {
+  flex: 3;
+  background: rgba(30, 41, 59, 0.3);
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.snap-sidebar {
+  flex: 1;
+  background: rgba(30, 41, 59, 0.3);
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.snap-toolbar {
+  padding: 1rem;
+  border-bottom: 1px solid #334155;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0f172a;
+}
+
+.snap-timeline {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.snap-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.snap-item:not(:last-child):before {
+  content: '';
+  position: absolute;
+  left: 11px;
+  top: 24px;
+  bottom: -24px;
+  width: 2px;
+  background: #334155;
+}
+
+.snap-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #334155;
+  border: 4px solid #0f172a;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.snap-item.active .snap-dot {
+  background: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+}
+
+.snap-content {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  flex: 1;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.snap-item.active .snap-content {
+  border-color: #38bdf8;
+}
+
+.snap-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.snap-title {
+  font-weight: 600;
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.snap-date {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.snap-tag {
+  background: rgba(167, 139, 250, 0.1);
+  color: #a78bfa;
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.7rem;
+  font-weight: bold;
+}
+
+.snap-desc {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  margin-bottom: 0.75rem;
+}
+
+.snap-stats {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.snap-stat {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.snap-diff {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.snap-diff-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #1e293b;
+  font-size: 0.85rem;
+}
+
+.snap-diff-row:last-child {
+  border-bottom: none;
+}
+
+.snap-diff-label {
+  color: #94a3b8;
+}
+
+.snap-diff-val.positive {
+  color: #10b981;
+}
+
+.snap-diff-val.negative {
+  color: #ef4444;
+}
+
+.snap-diff-val.neutral {
+  color: #f8fafc;
+}

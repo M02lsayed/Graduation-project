@@ -1,0 +1,22 @@
+[
+    {
+        "version": "v3.4",
+        "algorithm": "CatBoost",
+        "r2": 0.923,
+        "mae": 1240,
+        "rmse": 2105,
+        "author": "Mohamed",
+        "training_date": "06 Jul 2026",
+        "status": "Production"
+    },
+    {
+        "version": "v3.3",
+        "algorithm": "RandomForest",
+        "r2": 0.918,
+        "mae": 1310,
+        "rmse": 2250,
+        "author": "AutoML",
+        "training_date": "04 Jul 2026",
+        "status": "Archived"
+    }
+]

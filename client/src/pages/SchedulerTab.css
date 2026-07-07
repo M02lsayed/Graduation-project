@@ -1,0 +1,236 @@
+/* Scheduler & Queue Styles */
+.sched-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  color: #f8fafc;
+}
+
+.sched-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.sched-kpi-card {
+  background: rgba(30, 41, 59, 0.5);
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sched-kpi-title {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.sched-kpi-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f8fafc;
+}
+
+/* Sections */
+.sched-section {
+  background: rgba(30, 41, 59, 0.3);
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.sched-section-header {
+  padding: 1rem;
+  border-bottom: 1px solid #334155;
+  background: #0f172a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sched-section-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.sched-table-wrapper {
+  overflow-x: auto;
+}
+
+.sched-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.sched-table th {
+  background: #1e293b;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.sched-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #334155;
+  font-size: 0.9rem;
+}
+
+.sched-table tr:hover {
+  background: rgba(56, 189, 248, 0.05);
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.badge-running { background: rgba(56, 189, 248, 0.1); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.2); }
+.badge-waiting { background: rgba(245, 158, 11, 0.1); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.2); }
+.badge-queued { background: rgba(167, 139, 250, 0.1); color: #a78bfa; border: 1px solid rgba(167, 139, 250, 0.2); }
+.badge-completed { background: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.2); }
+.badge-failed { background: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.2); }
+.badge-paused { background: rgba(148, 163, 184, 0.1); color: #94a3b8; border: 1px solid rgba(148, 163, 184, 0.2); }
+
+/* Cron */
+.cron-code {
+  background: #0f172a;
+  border: 1px solid #334155;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.25rem;
+  font-family: monospace;
+  color: #f472b6;
+  font-size: 0.8rem;
+}
+
+/* Modal */
+.sched-modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(15, 23, 42, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.sched-modal {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+  width: 90%;
+  max-width: 800px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.sched-modal-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #334155;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sched-modal-body {
+  padding: 1.5rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.sched-modal-footer {
+  padding: 1.5rem;
+  border-top: 1px solid #334155;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.sched-form-group {
+  margin-bottom: 1.5rem;
+}
+
+.sched-form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.sched-input, .sched-select {
+  width: 100%;
+  background: #0f172a;
+  border: 1px solid #475569;
+  color: #f8fafc;
+  padding: 0.65rem;
+  border-radius: 0.375rem;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+/* Queue Monitoring */
+.sched-progress-bar-container {
+  height: 8px;
+  background: #0f172a;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.sched-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #38bdf8);
+  transition: width 0.3s ease;
+}
+
+.queue-drag-handle {
+  cursor: grab;
+  color: #64748b;
+  margin-right: 0.5rem;
+}
+
+/* Mini Layouts inside Tabs */
+.sched-grid-2col {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+}
+
+.sched-inner-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 0.5rem;
+}
+
+.sched-inner-tab {
+  background: transparent;
+  color: #94a3b8;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 0.25rem;
+}
+
+.sched-inner-tab.active {
+  background: #334155;
+  color: #f8fafc;
+}

@@ -1,0 +1,11 @@
+[
+    {
+        "id": "46a6caeb-956d-44c0-87b5-d820019156a1",
+        "name": "TEST Scrap",
+        "source": "Hatla2ee",
+        "targetRecords": 10,
+        "datetime": "2026-07-07T04:35",
+        "status": "Completed",
+        "lastRun": "2026-07-07T04:39:04.161241"
+    }
+]

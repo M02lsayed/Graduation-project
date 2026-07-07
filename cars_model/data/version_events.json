@@ -1,0 +1,29 @@
+[
+    {
+        "id": "event-1",
+        "category": "Dataset",
+        "title": "Dataset v1.4.2 Published",
+        "description": "+214 rows added via Scraper v2.0",
+        "impact": "Med Impact",
+        "date": "06 Jul 2026",
+        "timestamp": 1720252800
+    },
+    {
+        "id": "event-2",
+        "category": "Model",
+        "title": "Model v3.4 Deployed",
+        "description": "Algorithm: CatBoost | Accuracy: 92.3%",
+        "impact": "High Impact",
+        "date": "06 Jul 2026",
+        "timestamp": 1720242800
+    },
+    {
+        "id": "event-3",
+        "category": "Features",
+        "title": "Feature Set v1.7 Created",
+        "description": "Added 'Luxury Score' and 'Mileage Ratio'",
+        "impact": "Low Impact",
+        "date": "05 Jul 2026",
+        "timestamp": 1720152800
+    }
+]

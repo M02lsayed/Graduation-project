@@ -1,0 +1,1 @@
+{"targetRecords": 10, "delay": 2.0, "source": "Hatla2ee", "workers": 1, "retries": 3, "timeout": 10, "userAgent": "Chrome 138", "rotateUserAgents": true, "useProxy": false, "proxyUrl": ""}

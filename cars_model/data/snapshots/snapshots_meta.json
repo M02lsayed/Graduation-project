@@ -1,0 +1,70 @@
+[
+    {
+        "id": "snap_1783382972",
+        "name": "Saved Dataset Version",
+        "date": "07/07/2026 03:09 AM",
+        "rows": 15205,
+        "cols": 16,
+        "health": 86.6,
+        "desc": "Auto-generated snapshot from Save Changes.",
+        "tag": "WIP",
+        "user": "Admin",
+        "filename": "snap_1783382972.csv",
+        "diff": {
+            "rows_added": "+0",
+            "rows_deleted": "-0",
+            "cols_added": "0"
+        }
+    },
+    {
+        "id": "snap_1783381750",
+        "name": "Saved Dataset Version",
+        "date": "07/07/2026 02:49 AM",
+        "rows": 15205,
+        "cols": 16,
+        "health": 86.6,
+        "desc": "Auto-generated snapshot from Save Changes.",
+        "tag": "WIP",
+        "user": "Admin",
+        "filename": "snap_1783381750.csv",
+        "diff": {
+            "rows_added": "+0",
+            "rows_deleted": "-0",
+            "cols_added": "0"
+        }
+    },
+    {
+        "id": "snap_1783381723",
+        "name": "Saved Dataset Version",
+        "date": "07/07/2026 02:48 AM",
+        "rows": 15205,
+        "cols": 16,
+        "health": 86.6,
+        "desc": "Auto-generated snapshot from Save Changes.",
+        "tag": "WIP",
+        "user": "Admin",
+        "filename": "snap_1783381723.csv",
+        "diff": {
+            "rows_added": "+0",
+            "rows_deleted": "-0",
+            "cols_added": "0"
+        }
+    },
+    {
+        "id": "snap_1783381452",
+        "name": "Saved Dataset Version",
+        "date": "07/07/2026 02:44 AM",
+        "rows": 15205,
+        "cols": 16,
+        "health": 86.6,
+        "desc": "Auto-generated snapshot from Save Changes.",
+        "tag": "Production",
+        "user": "Admin",
+        "filename": "snap_1783381452.csv",
+        "diff": {
+            "rows_added": "+0",
+            "rows_deleted": "-0",
+            "cols_added": "0"
+        }
+    }
+]

@@ -1,0 +1,159 @@
+.scraper-management {
+  font-family: 'Inter', -apple-system, sans-serif;
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.scraper-header {
+  margin-bottom: 1.5rem;
+}
+
+.scraper-header h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin: 0;
+  color: #fff;
+}
+
+.scraper-header p {
+  color: #94a3b8;
+  margin-top: 0.25rem;
+  font-size: 1rem;
+}
+
+.scraper-tabs {
+  display: flex;
+  gap: 1rem;
+  border-bottom: 1px solid #334155;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.grid-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.grid-3col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 1200px) {
+  .grid-2col, .grid-3col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  background: #1e293b;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid #334155;
+}
+
+.panel h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #e2e8f0;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 0.75rem;
+}
+
+.progress-container {
+  background: #0f172a;
+  height: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #10b981);
+  transition: width 0.3s ease;
+}
+
+.config-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.config-item label {
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+.config-input {
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background: #0f172a;
+  border: 1px solid #475569;
+  color: #f8fafc;
+  outline: none;
+}
+
+.config-input:focus {
+  border-color: #38bdf8;
+}
+
+.logs-terminal {
+  background: #0f172a;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  height: 400px;
+  overflow-y: auto;
+  font-family: 'Courier New', Courier, monospace;
+  color: #a7f3d0;
+  border: 1px solid #334155;
+  white-space: pre-wrap;
+  font-size: 0.9rem;
+}
+
+.controls-bar {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 0.5rem;
+  border: 1px solid #334155;
+}
+
+.btn-icon {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-play { background: #10b981; color: white; }
+.btn-play:hover { background: #059669; }
+.btn-pause { background: #f59e0b; color: white; }
+.btn-stop { background: #ef4444; color: white; }
+
+.table-simple {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-simple th, .table-simple td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #334155;
+  text-align: left;
+}
+
+.table-simple th {
+  color: #94a3b8;
+  font-weight: 500;
+}
